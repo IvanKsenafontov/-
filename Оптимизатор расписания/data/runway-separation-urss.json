@@ -1,0 +1,759 @@
+{
+  "$id": "332",
+  "Id": 7,
+  "Comment": "",
+  "AirportCode": "URSS",
+  "UserId": null,
+  "Updatedate": "2025-07-09T08:02:27.5498249",
+  "RunwaysRegulations": {
+    "$id": "333",
+    "$values": [
+      {
+        "$id": "334",
+        "Id": 11,
+        "BeginTime": "00:00:00",
+        "EndTime": "23:59:59",
+        "RunwaysInfo": {
+          "$id": "335",
+          "$values": [
+            {
+              "$id": "336",
+              "Id": 19,
+              "RunwayType": 0,
+              "RunwayCode": "02",
+              "LineUpType": null,
+              "DepartureDistance": null,
+              "RunwaySeparations": {
+                "$id": "337",
+                "$values": [
+                  {
+                    "$id": "338",
+                    "Id": 28,
+                    "RelatedRunwayInfo": {
+                      "$ref": "336"
+                    },
+                    "Separations": {
+                      "$id": "339",
+                      "$values": [
+                        {
+                          "$id": "340",
+                          "Id": 433,
+                          "WakeCategory1": 0,
+                          "WakeCategory2": 0,
+                          "Interval": "00:01:00",
+                          "RunwaySeparation": {
+                            "$ref": "338"
+                          }
+                        },
+                        {
+                          "$id": "341",
+                          "Id": 434,
+                          "WakeCategory1": 0,
+                          "WakeCategory2": 1,
+                          "Interval": "00:01:00",
+                          "RunwaySeparation": {
+                            "$ref": "338"
+                          }
+                        },
+                        {
+                          "$id": "342",
+                          "Id": 435,
+                          "WakeCategory1": 0,
+                          "WakeCategory2": 2,
+                          "Interval": "00:01:00",
+                          "RunwaySeparation": {
+                            "$ref": "338"
+                          }
+                        },
+                        {
+                          "$id": "343",
+                          "Id": 436,
+                          "WakeCategory1": 0,
+                          "WakeCategory2": 3,
+                          "Interval": "00:01:00",
+                          "RunwaySeparation": {
+                            "$ref": "338"
+                          }
+                        },
+                        {
+                          "$id": "344",
+                          "Id": 437,
+                          "WakeCategory1": 1,
+                          "WakeCategory2": 0,
+                          "Interval": "00:01:00",
+                          "RunwaySeparation": {
+                            "$ref": "338"
+                          }
+                        },
+                        {
+                          "$id": "345",
+                          "Id": 438,
+                          "WakeCategory1": 1,
+                          "WakeCategory2": 1,
+                          "Interval": "00:01:00",
+                          "RunwaySeparation": {
+                            "$ref": "338"
+                          }
+                        },
+                        {
+                          "$id": "346",
+                          "Id": 439,
+                          "WakeCategory1": 1,
+                          "WakeCategory2": 2,
+                          "Interval": "00:01:00",
+                          "RunwaySeparation": {
+                            "$ref": "338"
+                          }
+                        },
+                        {
+                          "$id": "347",
+                          "Id": 440,
+                          "WakeCategory1": 1,
+                          "WakeCategory2": 3,
+                          "Interval": "00:01:00",
+                          "RunwaySeparation": {
+                            "$ref": "338"
+                          }
+                        },
+                        {
+                          "$id": "348",
+                          "Id": 441,
+                          "WakeCategory1": 2,
+                          "WakeCategory2": 0,
+                          "Interval": "00:01:00",
+                          "RunwaySeparation": {
+                            "$ref": "338"
+                          }
+                        },
+                        {
+                          "$id": "349",
+                          "Id": 442,
+                          "WakeCategory1": 2,
+                          "WakeCategory2": 1,
+                          "Interval": "00:01:00",
+                          "RunwaySeparation": {
+                            "$ref": "338"
+                          }
+                        },
+                        {
+                          "$id": "350",
+                          "Id": 443,
+                          "WakeCategory1": 2,
+                          "WakeCategory2": 2,
+                          "Interval": "00:01:00",
+                          "RunwaySeparation": {
+                            "$ref": "338"
+                          }
+                        },
+                        {
+                          "$id": "351",
+                          "Id": 444,
+                          "WakeCategory1": 2,
+                          "WakeCategory2": 3,
+                          "Interval": "00:01:00",
+                          "RunwaySeparation": {
+                            "$ref": "338"
+                          }
+                        },
+                        {
+                          "$id": "352",
+                          "Id": 445,
+                          "WakeCategory1": 3,
+                          "WakeCategory2": 0,
+                          "Interval": "00:01:00",
+                          "RunwaySeparation": {
+                            "$ref": "338"
+                          }
+                        },
+                        {
+                          "$id": "353",
+                          "Id": 446,
+                          "WakeCategory1": 3,
+                          "WakeCategory2": 1,
+                          "Interval": "00:01:00",
+                          "RunwaySeparation": {
+                            "$ref": "338"
+                          }
+                        },
+                        {
+                          "$id": "354",
+                          "Id": 447,
+                          "WakeCategory1": 3,
+                          "WakeCategory2": 2,
+                          "Interval": "00:01:00",
+                          "RunwaySeparation": {
+                            "$ref": "338"
+                          }
+                        },
+                        {
+                          "$id": "355",
+                          "Id": 448,
+                          "WakeCategory1": 3,
+                          "WakeCategory2": 3,
+                          "Interval": "00:01:00",
+                          "RunwaySeparation": {
+                            "$ref": "338"
+                          }
+                        }
+                      ]
+                    },
+                    "RunwayInfo": {
+                      "$ref": "336"
+                    }
+                  },
+                  {
+                    "$id": "356",
+                    "Id": 29,
+                    "RelatedRunwayInfo": {
+                      "$id": "357",
+                      "Id": 20,
+                      "RunwayType": 1,
+                      "RunwayCode": "24",
+                      "LineUpType": 0,
+                      "DepartureDistance": 2895,
+                      "RunwaySeparations": {
+                        "$id": "358",
+                        "$values": [
+                          {
+                            "$id": "359",
+                            "Id": 30,
+                            "RelatedRunwayInfo": {
+                              "$ref": "336"
+                            },
+                            "Separations": {
+                              "$id": "360",
+                              "$values": [
+                                {
+                                  "$id": "361",
+                                  "Id": 449,
+                                  "WakeCategory1": 0,
+                                  "WakeCategory2": 0,
+                                  "Interval": "00:01:00",
+                                  "RunwaySeparation": {
+                                    "$ref": "359"
+                                  }
+                                },
+                                {
+                                  "$id": "362",
+                                  "Id": 450,
+                                  "WakeCategory1": 0,
+                                  "WakeCategory2": 1,
+                                  "Interval": "00:01:00",
+                                  "RunwaySeparation": {
+                                    "$ref": "359"
+                                  }
+                                },
+                                {
+                                  "$id": "363",
+                                  "Id": 451,
+                                  "WakeCategory1": 0,
+                                  "WakeCategory2": 2,
+                                  "Interval": "00:01:00",
+                                  "RunwaySeparation": {
+                                    "$ref": "359"
+                                  }
+                                },
+                                {
+                                  "$id": "364",
+                                  "Id": 452,
+                                  "WakeCategory1": 0,
+                                  "WakeCategory2": 3,
+                                  "Interval": "00:01:00",
+                                  "RunwaySeparation": {
+                                    "$ref": "359"
+                                  }
+                                },
+                                {
+                                  "$id": "365",
+                                  "Id": 453,
+                                  "WakeCategory1": 1,
+                                  "WakeCategory2": 0,
+                                  "Interval": "00:01:00",
+                                  "RunwaySeparation": {
+                                    "$ref": "359"
+                                  }
+                                },
+                                {
+                                  "$id": "366",
+                                  "Id": 454,
+                                  "WakeCategory1": 1,
+                                  "WakeCategory2": 1,
+                                  "Interval": "00:01:00",
+                                  "RunwaySeparation": {
+                                    "$ref": "359"
+                                  }
+                                },
+                                {
+                                  "$id": "367",
+                                  "Id": 455,
+                                  "WakeCategory1": 1,
+                                  "WakeCategory2": 2,
+                                  "Interval": "00:01:00",
+                                  "RunwaySeparation": {
+                                    "$ref": "359"
+                                  }
+                                },
+                                {
+                                  "$id": "368",
+                                  "Id": 456,
+                                  "WakeCategory1": 1,
+                                  "WakeCategory2": 3,
+                                  "Interval": "00:01:00",
+                                  "RunwaySeparation": {
+                                    "$ref": "359"
+                                  }
+                                },
+                                {
+                                  "$id": "369",
+                                  "Id": 457,
+                                  "WakeCategory1": 2,
+                                  "WakeCategory2": 0,
+                                  "Interval": "00:01:00",
+                                  "RunwaySeparation": {
+                                    "$ref": "359"
+                                  }
+                                },
+                                {
+                                  "$id": "370",
+                                  "Id": 458,
+                                  "WakeCategory1": 2,
+                                  "WakeCategory2": 1,
+                                  "Interval": "00:01:00",
+                                  "RunwaySeparation": {
+                                    "$ref": "359"
+                                  }
+                                },
+                                {
+                                  "$id": "371",
+                                  "Id": 459,
+                                  "WakeCategory1": 2,
+                                  "WakeCategory2": 2,
+                                  "Interval": "00:01:00",
+                                  "RunwaySeparation": {
+                                    "$ref": "359"
+                                  }
+                                },
+                                {
+                                  "$id": "372",
+                                  "Id": 460,
+                                  "WakeCategory1": 2,
+                                  "WakeCategory2": 3,
+                                  "Interval": "00:01:00",
+                                  "RunwaySeparation": {
+                                    "$ref": "359"
+                                  }
+                                },
+                                {
+                                  "$id": "373",
+                                  "Id": 461,
+                                  "WakeCategory1": 3,
+                                  "WakeCategory2": 0,
+                                  "Interval": "00:01:00",
+                                  "RunwaySeparation": {
+                                    "$ref": "359"
+                                  }
+                                },
+                                {
+                                  "$id": "374",
+                                  "Id": 462,
+                                  "WakeCategory1": 3,
+                                  "WakeCategory2": 1,
+                                  "Interval": "00:01:00",
+                                  "RunwaySeparation": {
+                                    "$ref": "359"
+                                  }
+                                },
+                                {
+                                  "$id": "375",
+                                  "Id": 463,
+                                  "WakeCategory1": 3,
+                                  "WakeCategory2": 2,
+                                  "Interval": "00:01:00",
+                                  "RunwaySeparation": {
+                                    "$ref": "359"
+                                  }
+                                },
+                                {
+                                  "$id": "376",
+                                  "Id": 464,
+                                  "WakeCategory1": 3,
+                                  "WakeCategory2": 3,
+                                  "Interval": "00:01:00",
+                                  "RunwaySeparation": {
+                                    "$ref": "359"
+                                  }
+                                }
+                              ]
+                            },
+                            "RunwayInfo": {
+                              "$ref": "357"
+                            }
+                          },
+                          {
+                            "$id": "377",
+                            "Id": 31,
+                            "RelatedRunwayInfo": {
+                              "$ref": "357"
+                            },
+                            "Separations": {
+                              "$id": "378",
+                              "$values": [
+                                {
+                                  "$id": "379",
+                                  "Id": 465,
+                                  "WakeCategory1": 0,
+                                  "WakeCategory2": 0,
+                                  "Interval": "00:01:00",
+                                  "RunwaySeparation": {
+                                    "$ref": "377"
+                                  }
+                                },
+                                {
+                                  "$id": "380",
+                                  "Id": 466,
+                                  "WakeCategory1": 0,
+                                  "WakeCategory2": 1,
+                                  "Interval": "00:01:00",
+                                  "RunwaySeparation": {
+                                    "$ref": "377"
+                                  }
+                                },
+                                {
+                                  "$id": "381",
+                                  "Id": 467,
+                                  "WakeCategory1": 0,
+                                  "WakeCategory2": 2,
+                                  "Interval": "00:01:00",
+                                  "RunwaySeparation": {
+                                    "$ref": "377"
+                                  }
+                                },
+                                {
+                                  "$id": "382",
+                                  "Id": 468,
+                                  "WakeCategory1": 0,
+                                  "WakeCategory2": 3,
+                                  "Interval": "00:01:00",
+                                  "RunwaySeparation": {
+                                    "$ref": "377"
+                                  }
+                                },
+                                {
+                                  "$id": "383",
+                                  "Id": 469,
+                                  "WakeCategory1": 1,
+                                  "WakeCategory2": 0,
+                                  "Interval": "00:01:00",
+                                  "RunwaySeparation": {
+                                    "$ref": "377"
+                                  }
+                                },
+                                {
+                                  "$id": "384",
+                                  "Id": 470,
+                                  "WakeCategory1": 1,
+                                  "WakeCategory2": 1,
+                                  "Interval": "00:01:00",
+                                  "RunwaySeparation": {
+                                    "$ref": "377"
+                                  }
+                                },
+                                {
+                                  "$id": "385",
+                                  "Id": 471,
+                                  "WakeCategory1": 1,
+                                  "WakeCategory2": 2,
+                                  "Interval": "00:01:00",
+                                  "RunwaySeparation": {
+                                    "$ref": "377"
+                                  }
+                                },
+                                {
+                                  "$id": "386",
+                                  "Id": 472,
+                                  "WakeCategory1": 1,
+                                  "WakeCategory2": 3,
+                                  "Interval": "00:01:00",
+                                  "RunwaySeparation": {
+                                    "$ref": "377"
+                                  }
+                                },
+                                {
+                                  "$id": "387",
+                                  "Id": 473,
+                                  "WakeCategory1": 2,
+                                  "WakeCategory2": 0,
+                                  "Interval": "00:01:00",
+                                  "RunwaySeparation": {
+                                    "$ref": "377"
+                                  }
+                                },
+                                {
+                                  "$id": "388",
+                                  "Id": 474,
+                                  "WakeCategory1": 2,
+                                  "WakeCategory2": 1,
+                                  "Interval": "00:01:00",
+                                  "RunwaySeparation": {
+                                    "$ref": "377"
+                                  }
+                                },
+                                {
+                                  "$id": "389",
+                                  "Id": 475,
+                                  "WakeCategory1": 2,
+                                  "WakeCategory2": 2,
+                                  "Interval": "00:01:00",
+                                  "RunwaySeparation": {
+                                    "$ref": "377"
+                                  }
+                                },
+                                {
+                                  "$id": "390",
+                                  "Id": 476,
+                                  "WakeCategory1": 2,
+                                  "WakeCategory2": 3,
+                                  "Interval": "00:01:00",
+                                  "RunwaySeparation": {
+                                    "$ref": "377"
+                                  }
+                                },
+                                {
+                                  "$id": "391",
+                                  "Id": 477,
+                                  "WakeCategory1": 3,
+                                  "WakeCategory2": 0,
+                                  "Interval": "00:01:00",
+                                  "RunwaySeparation": {
+                                    "$ref": "377"
+                                  }
+                                },
+                                {
+                                  "$id": "392",
+                                  "Id": 478,
+                                  "WakeCategory1": 3,
+                                  "WakeCategory2": 1,
+                                  "Interval": "00:01:00",
+                                  "RunwaySeparation": {
+                                    "$ref": "377"
+                                  }
+                                },
+                                {
+                                  "$id": "393",
+                                  "Id": 479,
+                                  "WakeCategory1": 3,
+                                  "WakeCategory2": 2,
+                                  "Interval": "00:01:00",
+                                  "RunwaySeparation": {
+                                    "$ref": "377"
+                                  }
+                                },
+                                {
+                                  "$id": "394",
+                                  "Id": 480,
+                                  "WakeCategory1": 3,
+                                  "WakeCategory2": 3,
+                                  "Interval": "00:01:00",
+                                  "RunwaySeparation": {
+                                    "$ref": "377"
+                                  }
+                                }
+                              ]
+                            },
+                            "RunwayInfo": {
+                              "$ref": "357"
+                            }
+                          }
+                        ]
+                      },
+                      "RunwayRegulation": {
+                        "$ref": "334"
+                      }
+                    },
+                    "Separations": {
+                      "$id": "395",
+                      "$values": [
+                        {
+                          "$id": "396",
+                          "Id": 481,
+                          "WakeCategory1": 0,
+                          "WakeCategory2": 0,
+                          "Interval": "00:01:00",
+                          "RunwaySeparation": {
+                            "$ref": "356"
+                          }
+                        },
+                        {
+                          "$id": "397",
+                          "Id": 482,
+                          "WakeCategory1": 0,
+                          "WakeCategory2": 1,
+                          "Interval": "00:01:00",
+                          "RunwaySeparation": {
+                            "$ref": "356"
+                          }
+                        },
+                        {
+                          "$id": "398",
+                          "Id": 483,
+                          "WakeCategory1": 0,
+                          "WakeCategory2": 2,
+                          "Interval": "00:01:00",
+                          "RunwaySeparation": {
+                            "$ref": "356"
+                          }
+                        },
+                        {
+                          "$id": "399",
+                          "Id": 484,
+                          "WakeCategory1": 0,
+                          "WakeCategory2": 3,
+                          "Interval": "00:01:00",
+                          "RunwaySeparation": {
+                            "$ref": "356"
+                          }
+                        },
+                        {
+                          "$id": "400",
+                          "Id": 485,
+                          "WakeCategory1": 1,
+                          "WakeCategory2": 0,
+                          "Interval": "00:01:00",
+                          "RunwaySeparation": {
+                            "$ref": "356"
+                          }
+                        },
+                        {
+                          "$id": "401",
+                          "Id": 486,
+                          "WakeCategory1": 1,
+                          "WakeCategory2": 1,
+                          "Interval": "00:01:00",
+                          "RunwaySeparation": {
+                            "$ref": "356"
+                          }
+                        },
+                        {
+                          "$id": "402",
+                          "Id": 487,
+                          "WakeCategory1": 1,
+                          "WakeCategory2": 2,
+                          "Interval": "00:01:00",
+                          "RunwaySeparation": {
+                            "$ref": "356"
+                          }
+                        },
+                        {
+                          "$id": "403",
+                          "Id": 488,
+                          "WakeCategory1": 1,
+                          "WakeCategory2": 3,
+                          "Interval": "00:01:00",
+                          "RunwaySeparation": {
+                            "$ref": "356"
+                          }
+                        },
+                        {
+                          "$id": "404",
+                          "Id": 489,
+                          "WakeCategory1": 2,
+                          "WakeCategory2": 0,
+                          "Interval": "00:01:00",
+                          "RunwaySeparation": {
+                            "$ref": "356"
+                          }
+                        },
+                        {
+                          "$id": "405",
+                          "Id": 490,
+                          "WakeCategory1": 2,
+                          "WakeCategory2": 1,
+                          "Interval": "00:01:00",
+                          "RunwaySeparation": {
+                            "$ref": "356"
+                          }
+                        },
+                        {
+                          "$id": "406",
+                          "Id": 491,
+                          "WakeCategory1": 2,
+                          "WakeCategory2": 2,
+                          "Interval": "00:01:00",
+                          "RunwaySeparation": {
+                            "$ref": "356"
+                          }
+                        },
+                        {
+                          "$id": "407",
+                          "Id": 492,
+                          "WakeCategory1": 2,
+                          "WakeCategory2": 3,
+                          "Interval": "00:01:00",
+                          "RunwaySeparation": {
+                            "$ref": "356"
+                          }
+                        },
+                        {
+                          "$id": "408",
+                          "Id": 493,
+                          "WakeCategory1": 3,
+                          "WakeCategory2": 0,
+                          "Interval": "00:01:00",
+                          "RunwaySeparation": {
+                            "$ref": "356"
+                          }
+                        },
+                        {
+                          "$id": "409",
+                          "Id": 494,
+                          "WakeCategory1": 3,
+                          "WakeCategory2": 1,
+                          "Interval": "00:01:00",
+                          "RunwaySeparation": {
+                            "$ref": "356"
+                          }
+                        },
+                        {
+                          "$id": "410",
+                          "Id": 495,
+                          "WakeCategory1": 3,
+                          "WakeCategory2": 2,
+                          "Interval": "00:01:00",
+                          "RunwaySeparation": {
+                            "$ref": "356"
+                          }
+                        },
+                        {
+                          "$id": "411",
+                          "Id": 496,
+                          "WakeCategory1": 3,
+                          "WakeCategory2": 3,
+                          "Interval": "00:01:00",
+                          "RunwaySeparation": {
+                            "$ref": "356"
+                          }
+                        }
+                      ]
+                    },
+                    "RunwayInfo": {
+                      "$ref": "336"
+                    }
+                  }
+                ]
+              },
+              "RunwayRegulation": {
+                "$ref": "334"
+              }
+            },
+            {
+              "$ref": "357"
+            }
+          ]
+        },
+        "RunwayRegulationVariant": {
+          "$ref": "332"
+        }
+      }
+    ]
+  }
+}
